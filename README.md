@@ -53,25 +53,27 @@ The project focuses on a clean user interface, responsive design, intuitive inte
 
 ## 📁 Project Structure
 
+```text
 SmartNotes/
-|
+│
 ├── images/
 │   ├── delete.png
 │   ├── edit.png
 │   ├── notes.png
 │   ├── pin.png
 │   └── unpin.png
-|
+│
 ├── screenshots/
 │   ├── home.png
 │   ├── note-editing.png
 │   ├── notes-organization.png
 │   └── mobile-view.png
-|
+│
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
+```
 
 ## 🚀 Getting Started
 
